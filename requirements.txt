@@ -1,0 +1,6 @@
+pandas
+scikit-learn
+boto3
+fastapi
+uvicorn
+pydantic
