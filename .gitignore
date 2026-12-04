@@ -1,0 +1,8 @@
+.env
+model.pkl
+model (2).pkl
+secretkeys.py
+*.ipynb_checkpoints
+__pycache__/
+*.pyc
+.idea/
