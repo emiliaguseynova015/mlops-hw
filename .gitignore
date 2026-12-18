@@ -6,3 +6,5 @@ secretkeys.py
 __pycache__/
 *.pyc
 .idea/
+mlruns/
+mlflow.db
