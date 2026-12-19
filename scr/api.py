@@ -6,7 +6,7 @@ from pydantic import BaseModel
 
 app = FastAPI(title="MLOps Price Prediction API")
 
-MODEL_PATH = "/app/models/model.pkl"
+MODEL_PATH = os.getenv("MODEL_PATH", "/app/models/model.pkl")
 model = None
 
 
