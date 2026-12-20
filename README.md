@@ -1,4 +1,4 @@
-# MLOps HW1 + HW2: ML Pipeline, Docker, MLflow, Tests & CI
+# MLOps HW1 + HW2: ML Pipeline, Docker, MLflow, Tests, CI
 
 ## Описание задачи
 Проект предсказывает цену аренды жилья (задача регрессии) на основе данных из S3-хранилища.
